@@ -1,19 +1,20 @@
-import React from 'react'
+import type { Metadata, Viewport } from 'next'
 import './styles.css'
 
-export const metadata = {
-  description: 'A blank template using Payload in a Next.js app.',
-  title: 'Payload Blank Template',
+export const metadata: Metadata = {
+  title: 'Kilas Times News',
+  description: 'Portal berita terkini dan terpercaya',
 }
 
-export default async function RootLayout(props: { children: React.ReactNode }) {
-  const { children } = props
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+}
 
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
-      <body>
-        <main>{children}</main>
-      </body>
+    <html lang="id" className="overflow-x-clip">
+      <body className="overflow-x-clip max-w-[100vw] bg-white text-zinc-900">{children}</body>
     </html>
   )
 }

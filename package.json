@@ -18,18 +18,22 @@
     "test:int": "cross-env NODE_OPTIONS=--no-deprecation vitest run --config ./vitest.config.mts"
   },
   "dependencies": {
+    "@payloadcms/db-sqlite": "3.96.0",
     "@payloadcms/next": "3.96.0",
     "@payloadcms/richtext-lexical": "3.96.0",
+    "@payloadcms/storage-vercel-blob": "^3.93.0",
     "@payloadcms/ui": "3.96.0",
+    "@tailwindcss/postcss": "^4.3.5",
     "cross-env": "^7.0.3",
     "dotenv": "16.4.7",
     "graphql": "^16.8.1",
     "next": "16.4.6",
     "payload": "3.96.0",
+    "postcss": "^8.5.35",
     "react": "19.2.9",
     "react-dom": "19.2.9",
     "sharp": "0.35.4",
-    "@payloadcms/db-sqlite": "3.96.0"
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@playwright/test": "1.63.0",
