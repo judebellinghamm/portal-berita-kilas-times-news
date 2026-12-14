@@ -4,7 +4,6 @@ import { vercelBlobStorage } from '@payloadcms/storage-vercel-blob'
 import path from 'path'
 import { buildConfig } from 'payload'
 import { fileURLToPath } from 'url'
-import sharp from 'sharp'
 
 import { Users } from './collections/Users'
 import { Media } from './collections/Media'
@@ -33,10 +32,10 @@ export default buildConfig({
       authToken: process.env.DATABASE_AUTH_TOKEN || '',
     },
   }),
-  sharp,
   plugins: [
     vercelBlobStorage({
       enabled: true,
+      addRandomSuffix: true,
       collections: {
         media: true,
       },
